@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+dist/
+*.egg-info/
+.playwright/
+/reader.html
+/out/
+node_modules/
+.mypy_cache/
+.ruff_cache/
